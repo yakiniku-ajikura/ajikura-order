@@ -96,7 +96,15 @@ html, body {
   max-width: 100vw;
   overflow-x: clip;
 }
-#customerView:not(.hidden) {
+#customerView:not(.hidden)
+    #toast {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 60;
+}
+    {
   margin-left: auto !important;
   margin-right: auto !important;
 }
